@@ -215,3 +215,6 @@ desde STM32CubeIDE.
 - STM32CubeProgrammer
 - Git y GitHub
 
+## Desarrolladores
+Danna Cristina Castro Hernández
+César Andrés Zuleta Malanco 
