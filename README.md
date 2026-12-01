@@ -216,5 +216,5 @@ desde STM32CubeIDE.
 - Git y GitHub
 
 ## Desarrolladores
-Danna Cristina Castro Hernández
-César Andrés Zuleta Malanco 
+- Danna Cristina Castro Hernández
+- César Andrés Zuleta Malanco 
