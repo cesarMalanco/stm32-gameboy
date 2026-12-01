@@ -1,0 +1,34 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+__MACOSX/
+
+# STM32CubeIDE build directories
+Debug/
+Release/
+build/
+.metadata/
+
+# Compilation artifacts
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.su
+*.cyclo
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*~
+
+# Compressed backups
+*.zip
+
+# Local environment
+.env
+.env.local
